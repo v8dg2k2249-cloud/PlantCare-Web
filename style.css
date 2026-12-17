@@ -1,0 +1,242 @@
+body {
+  font: 17px system-ui;
+  background: #f4f5ee;
+  color: #243b2c;
+  margin: auto;
+  max-width: 540px;
+  padding: 24px 18px 80px;
+}
+button,
+input,
+select {
+  font: inherit;
+  padding: 12px;
+  border: 1px solid #b7c7b7;
+  border-radius: 12px;
+  background: white;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+  margin: 4px;
+}
+article {
+  background: white;
+  border-radius: 20px;
+  padding: 18px;
+  margin: 14px 0;
+}
+h1 {
+  font-size: 34px;
+}
+small {
+  color: #647466;
+}
+img {
+  max-width: 100%;
+  border-radius: 12px;
+}
+button.primary {
+  background: #315d42;
+  color: white;
+}
+label {
+  display: block;
+  margin-top: 12px;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  padding: max(24px, env(safe-area-inset-top)) 18px 80px;
+  background: #f3f5ec;
+}
+h1 {
+  letter-spacing: -1px;
+  margin-bottom: 4px;
+}
+h2 {
+  font-size: 24px;
+}
+h3 {
+  margin-top: 0;
+}
+article {
+  box-shadow: 0 3px 18px #243b2c09;
+}
+button {
+  min-height: 46px;
+  font-weight: 600;
+}
+button.primary {
+  border-color: #315d42;
+}
+button:disabled {
+  opacity: 0.45;
+}
+.hero {
+  background: #254b38;
+  color: #fff;
+}
+.hero small {
+  color: #dce9d8;
+}
+.actions {
+  display: flex;
+  gap: 8px;
+}
+.actions button {
+  flex: 1;
+  margin: 0;
+}
+.planthead {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+}
+.planthead img,
+.planticon {
+  width: 88px;
+  height: 112px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+.planticon {
+  display: grid;
+  place-items: center;
+  background: #e0e9d8;
+  font-size: 42px;
+}
+.planthead h3 {
+  margin: 0 0 6px;
+}
+.days {
+  font-size: 23px;
+  font-weight: 700;
+  color: #42634d;
+  margin: 6px 0;
+}
+.advice {
+  background: #e0e9d8;
+  border-radius: 14px;
+  padding: 14px;
+  line-height: 1.6;
+}
+.choices {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 6px;
+}
+.choices button {
+  margin: 0;
+}
+#weather {
+  font-size: 14px;
+  color: #647466;
+}
+label {
+  font-size: 14px;
+  color: #647466;
+  margin: 16px 0 8px;
+}
+details {
+  margin: 24px 0;
+}
+input[type="file"] {
+  max-width: 100%;
+}
+body {
+  background: #faf7ed;
+  color: #163f32;
+  padding-bottom: calc(110px + env(safe-area-inset-bottom));
+  max-width: 640px;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 14px;
+  color: #526b58;
+}
+header b {
+  letter-spacing: 3px;
+}
+h1 {
+  margin: 16px 0 4px;
+  font-size: 31px;
+}
+article {
+  border: 1px solid #e6e8db;
+  box-shadow: 0 5px 18px #163f3206;
+}
+.hero {
+  background:
+    radial-gradient(ellipse at 110% 120%, #508464 0, transparent 63%), #163f32;
+  padding: 22px;
+}
+.hero h2 {
+  margin: 8px 0;
+}
+.hero p {
+  margin: 4px 0;
+}
+#weather {
+  margin: 0 0 20px;
+}
+nav.actions {
+  position: fixed;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: min(100%, 640px);
+  background: #fffef8;
+  border-top: 1px solid #dce3d5;
+  padding: 9px 10px calc(9px + env(safe-area-inset-bottom));
+  z-index: 5;
+  gap: 3px;
+  border-radius: 22px 22px 0 0;
+  box-shadow: 0 -6px 24px #163f3209;
+}
+nav button {
+  font-size: 15px;
+  padding: 8px 0;
+  border: none;
+  background: transparent;
+}
+button.primary {
+  background: #163f32;
+}
+button {
+  max-width: 100%;
+  font-size: 16px;
+}
+input,
+select {
+  max-width: 100%;
+  font-size: 16px;
+}
+summary {
+  cursor: pointer;
+  min-height: 44px;
+}
+.advice {
+  white-space: pre-line;
+  font-size: 16px;
+  background: #edf2e5;
+}
+.choices > * {
+  min-width: 0;
+}
+.planthead img,
+.planticon {
+  flex-shrink: 0;
+}
+a {
+  color: #315d42;
+}
+progress {
+  width: 100%;
+  accent-color: #c8df94;
+}
