@@ -1,1 +1,1 @@
-{"name":"植日 Plant Care","short_name":"植日","start_url":"./","display":"standalone","background_color":"#f4f5ee","theme_color":"#e8efe5","lang":"zh-Hant"}
+{"name":"植日 PlantCare","short_name":"植日","start_url":"./","scope":"./","display":"standalone","background_color":"#faf7ed","theme_color":"#163f32","lang":"zh-Hant","icons":[{"src":"icon192.png","sizes":"192x192","type":"image/png"},{"src":"icon.png","sizes":"512x512","type":"image/png"}]}
